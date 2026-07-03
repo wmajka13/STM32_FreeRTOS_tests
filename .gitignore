@@ -1,0 +1,37 @@
+# ==========================================
+# STM32CubeIDE / Eclipse
+# ==========================================
+# Pliki konfiguracyjne workspace'a Eclipse (jeśli repozytorium jest na poziomie workspace)
+.metadata/
+
+# Pliki konfiguracyjne debuggera (często zawierają absolutne ścieżki na dysku)
+*.launch
+
+# ==========================================
+# Foldery z wynikiem kompilacji (Build)
+# ==========================================
+Debug/
+Release/
+build/
+out/
+
+# ==========================================
+# Pliki binarne, wynikowe i obiektowe (C/C++)
+# ==========================================
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.a
+*.so
+
+# ==========================================
+# Pliki systemowe (Windows / macOS)
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
